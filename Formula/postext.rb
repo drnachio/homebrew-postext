@@ -12,23 +12,23 @@ class Postext < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/drnachio/postext/releases/download/v1.114.5/postext-macos-arm64"
-      sha256 "e377e658e65d0a1bf4a084e0173adc0f9963e245a5e65b4397298955dbd856d7"
+      url "https://github.com/drnachio/postext/releases/download/v1.114.6/postext-macos-arm64"
+      sha256 "2369d60f9bedae97ec610554bd69e16556284efe5d86441044109856153ac944"
     end
     on_intel do
-      url "https://github.com/drnachio/postext/releases/download/v1.114.5/postext-macos-x64"
-      sha256 "8aff5401c143d2ff2b0bdb3da3fae01f598b18e2f20021716aebe4ec66c816db"
+      url "https://github.com/drnachio/postext/releases/download/v1.114.6/postext-macos-x64"
+      sha256 "f78fc177e86a6122fbbd1a938d3976ac5856d5620e2538052c954bc2fe08f7db"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/drnachio/postext/releases/download/v1.114.5/postext-linux-arm64"
-      sha256 "7750510cc95db54121ee64377e018931f791839c86a301b6515af7ae1eafc056"
+      url "https://github.com/drnachio/postext/releases/download/v1.114.6/postext-linux-arm64"
+      sha256 "1de12462f9fd2b9749f33ffbf815678ae4d9eb5a9263a8d2b99f45e87d4b5eef"
     end
     on_intel do
-      url "https://github.com/drnachio/postext/releases/download/v1.114.5/postext-linux-x64"
-      sha256 "6abf3536d5cb7a6edf2690b8e0a8d6d5ef478cb2c56b4067900ff5f3036e74f2"
+      url "https://github.com/drnachio/postext/releases/download/v1.114.6/postext-linux-x64"
+      sha256 "05748735684cea05d9ff08edc6a9a22b50c45c4ca08f69711bfc5f9e22dc47c1"
     end
   end
 
